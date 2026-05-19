@@ -1,0 +1,6 @@
+Stock,Sector,Ann Vol (%),Risk Level,Trend Strength,Direction,GARCH AIC
+HDFCBANK.NS,Banking,11.51,Low,0.8459,Downtrend,4127.24
+TCS.NS,IT,13.79,Low,0.4891,Uptrend,4160.87
+SUNPHARMA.NS,Pharma,15.04,Low,0.9246,Downtrend,4133.25
+HINDUNILVR.NS,FMCG,18.99,Low,0.4486,Downtrend,4070.98
+MARUTI.NS,Auto,14.71,Low,0.9043,Uptrend,4371.03
